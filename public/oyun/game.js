@@ -727,7 +727,7 @@ const T = {
   penMiss: ['{gk} uzandı ve {p} tarafından kullanılan penaltıyı kurtardı!', '{p} penaltıda topu dışarı gönderdi!', '{p} penaltıda direğe nişan aldı, top dışarıda!'],
   og: ['Talihsiz an! {p} topu kendi kalesine gönderdi.', 'Kendi kalesine gol! {p} uzaklaştırmak isterken topu ağlara yolladı.'],
   var: ['{p} golü attı ama VAR ofsayt gerekçesiyle golü iptal etti!', '{p} topu ağlara gönderdi, ancak öncesinde faul var: gol geçersiz!'],
-  yellow: ['{p} sert müdahalesi nedeniyle sarı kart gördü.', '{p} itirazdan sarı kart gördü.', '{p} taktik faul yaptı, sarı kart.', 'Hakem {p} oyuncusuna sarı kartını gösterdi.'],
+  yellow: ['{p} sert müdahalesi nedeniyle sarı kart gördü.', '{p} itirazdan sarı kart gördü.', '{p} taktik faul yaptı, sarı kart.', 'Hakem sarı kartını {p} için çıkardı.'],
   red2: ['{p} ikinci sarı karttan kırmızı kart gördü! {t} 10 kişi kaldı.'],
   red: ['{p} son adam pozisyonunda faul yaptı, direkt kırmızı kart!', '{p} çok sert girdi, hakem direkt kırmızı kartı çıkardı!'],
   save: ['{gk} {p} tarafından çekilen şutta müthiş bir kurtarış yaptı!', '{p} kafayı vurdu, {gk} gole izin vermedi!', '{gk} bire birde {p} karşısında kalesini gole kapattı!'],
