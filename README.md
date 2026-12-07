@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Futbol Fetih Çarkı 2026/27
 
-## Getting Started
+Çarkı çevir, rakibini seç, maçı simüle et, haritayı fethet.
 
-First, run the development server:
+## Nasıl oynanır
+
+1. Ana menüden bir lig haritası, Şampiyonlar Ligi ya da Büyük Avrupa Fethi seç.
+2. İstersen takımını seç (ya da seçmeden izle).
+3. **1. çark** saldıran takımı seçer. **2. çark** o takımın haritadaki komşularından rakibi seçer.
+4. Maç simüle edilir: goller, asistler, kartlar, penaltılar, VAR, sakatlıklar, oyuncu değişiklikleri, uzatmalar ve seri penaltılar.
+5. Kazanan çekişilen bölgeyi alır (ayarlardan "kaybedenin tüm toprakları" kuralı da seçilebilir).
+6. Kaybeden takım **en iyi oyuncusunu** kazanana verir. Oyuncu, kazanan takımın ilk 11'inde aynı mevkideki en zayıf oyuncudan güçlüyse ilk 11'e girer, değilse yedek kulübesine geçer.
+7. Haritada tek takım kalınca şampiyon belli olur.
+
+**Kupa modu:** Kura çarkı önce bir takımı, sonra rakibini seçer. Tek maç eleme, berabere biterse uzatma ve penaltılar oynanır. Tek sayıda takım kalırsa son takım bay geçer.
+
+## Modlar
+
+- **Lig haritaları:** Trendyol Süper Lig, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal ve Eredivisie, 2026/27 sezonundaki takımlarıyla. Her ligin kendi kupası (Türkiye Kupası, FA Cup, Copa del Rey…) eleme modunda oynanabilir.
+- **Şampiyonlar Ligi:** 2026/27 lig aşamasının 36 takımı. Avrupa haritasında fetih ya da eleme kupası.
+- **Büyük Avrupa Fethi:** 8 ligin 150 takımı tek haritada.
+
+Otomatik oynatma, 4 hız seçeneği, gol krallığı, maç geçmişi ve kadro ekranı vardır. Oyun tarayıcıda kaydedilir, kaldığın yerden devam edebilirsin.
+
+## Veri
+
+- Kadrolar ve puanlar EA SPORTS FC 27 puanlarına dayanan 2026/27 veri setinden alınmıştır. Kaynak: [salanmato/fastfut](https://github.com/salanmato/fastfut), MIT lisanslı.
+- Veri setinde uydurma oyuncularla doldurulmuş ya da hiç bulunmayan 41 kulübün kadroları Wikipedia'dan (Kasım–Aralık 2026) alınmıştır. Bunlar Süper Lig, Liga Portugal ve Eredivisie'nin küçük kulüplerinin çoğu, Brest ve Le Mans ile Şampiyonlar Ligi'ndeki Slovan Bratislava, Sabah ve LASK'tır (tam liste `veri-araclari/clubs.py` dosyasında). Bu oyuncuların FC 27 puanı yoksa puanları tahmin edilir ve oyunda "~" işaretiyle gösterilir.
+- Harita sınırları: Natural Earth (kamu malı).
+
+Veri dosyaları `veri-araclari/` klasöründeki `build.py` betiğiyle üretilir (Python 3, matplotlib). Betik, veri setinin ve Natural Earth dosyalarının yerel kopyalarını bekler. Dosya yolları betiğin başında yazar. Çıktı `public/oyun/data/` klasörüne yazılır.
+
+## Yapı
+
+- `public/oyun/`: oyunun kendisi (bağımsız HTML/CSS/JS, kurulum gerektirmez)
+- `app/page.tsx`: Next.js ana sayfası, oyunu tam ekran gösterir
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Oyun hayran yapımıdır. Hiçbir kulüp, lig veya kuruluşla bağlantısı yoktur. Kulüp logoları kullanılmaz, takımlar renkleri ve kısaltmalarıyla gösterilir.

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Futbol Fetih Çarkı 2026/27</title>
+<meta name="description" content="Çarkı çevir, rakibini seç, maçı simüle et, haritayı fethet. 2026/27 sezonu güncel kadrolarla futbol fetih oyunu.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2322c55e'/%3E%3Cpath d='M32 14l9 7-3 11H26l-3-11z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- ANA MENÜ -->
+  <section id="scr-home" class="screen active">
+    <header class="hero">
+      <div class="hero-ball">⚽</div>
+      <h1>Futbol Fetih Çarkı</h1>
+      <p class="hero-sub">2026/27 sezonu · güncel kadrolar · çarkı çevir, rakibini seç, haritayı fethet</p>
+      <div id="resume-box" class="resume hidden">
+        <span id="resume-text"></span>
+        <button class="btn primary" id="btn-resume">Kaldığın yerden devam et</button>
+        <button class="btn ghost" id="btn-discard">Sil</button>
+      </div>
+    </header>
+    <h2 class="sec-title">🗺️ Lig haritaları</h2>
+    <div id="grid-leagues" class="mode-grid"></div>
+    <h2 class="sec-title">🏆 Kupalar ve özel haritalar</h2>
+    <div id="grid-special" class="mode-grid"></div>
+    <footer class="foot">
+      Kadrolar ve puanlar: EA SPORTS FC 27 puanlarına dayalı 2026/27 veri seti; eksik kalan kulüplerin kadroları Wikipedia'dan (Kasım–Aralık 2026) alındı. "~" işaretli puanlar tahminidir.
+      Oyun hayran yapımıdır, hiçbir kulüp veya kuruluşla bağlantısı yoktur.
+    </footer>
+  </section>
+
+  <!-- TAKIM SEÇİMİ -->
+  <section id="scr-setup" class="screen">
+    <div class="topbar">
+      <button class="btn ghost" data-go="home">← Menü</button>
+      <h2 id="setup-title"></h2>
+    </div>
+    <div class="setup-wrap">
+      <div class="setup-opts">
+        <div class="opt-group">
+          <div class="opt-label">Oyun türü</div>
+          <div class="seg" id="opt-type"></div>
+        </div>
+        <div class="opt-group" id="rule-group">
+          <div class="opt-label">Fetih kuralı</div>
+          <div class="seg" id="opt-rule">
+            <button data-v="bolge" class="on">Kazanan çekişilen bölgeyi alır</button>
+            <button data-v="hepsi">Kazanan kaybedenin tüm topraklarını alır</button>
+          </div>
+        </div>
+        <div class="opt-group">
+          <div class="opt-label">Hız</div>
+          <div class="seg" id="opt-speed">
+            <button data-v="yavas">Yavaş</button>
+            <button data-v="normal" class="on">Normal</button>
+            <button data-v="hizli">Hızlı</button>
+            <button data-v="aninda">Anında</button>
+          </div>
+        </div>
+        <p class="hint" id="setup-hint"></p>
+        <button class="btn big primary" id="btn-start">Takım seçmeden başla (izle)</button>
+      </div>
+      <div>
+        <div class="opt-label">Takımını seç <span class="muted">(ilk 11 ortalamasına göre sıralı)</span></div>
+        <div id="team-pick" class="team-pick"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OYUN -->
+  <section id="scr-game" class="screen">
+    <div class="topbar game-top">
+      <button class="btn ghost" id="btn-menu">← Menü</button>
+      <div class="gt-title"><span id="g-flag"></span> <b id="g-name"></b> <span id="g-sub" class="muted"></span></div>
+      <div class="gt-right">
+        <select id="g-speed" title="Hız">
+          <option value="yavas">Yavaş</option><option value="normal">Normal</option>
+          <option value="hizli">Hızlı</option><option value="aninda">Anında</option>
+        </select>
+        <label class="auto"><input type="checkbox" id="g-auto"> Otomatik</label>
+      </div>
+    </div>
+    <div class="game-wrap">
+      <div class="map-box" id="map-box">
+        <svg id="map" xmlns="http://www.w3.org/2000/svg"></svg>
+        <div class="map-ctrl">
+          <button id="z-in" title="Yakınlaştır">+</button>
+          <button id="z-out" title="Uzaklaştır">−</button>
+          <button id="z-reset" title="Sığdır">⤢</button>
+        </div>
+        <div id="tip" class="tip hidden"></div>
+        <div id="map-banner" class="map-banner hidden"></div>
+      </div>
+      <aside class="panel">
+        <div class="wheel-card">
+          <div class="wheel-head"><span id="wheel-step">1. çark: saldıran takım</span></div>
+          <div class="wheel-wrap">
+            <canvas id="wheel" width="560" height="560"></canvas>
+            <div class="pointer"></div>
+          </div>
+          <div id="wheel-label" class="wheel-label">—</div>
+          <div class="vs-row" id="vs-row"></div>
+          <button class="btn big primary" id="btn-spin">🎡 Çarkı çevir</button>
+        </div>
+        <div class="tabs">
+          <button data-tab="durum" class="on">Durum</button>
+          <button data-tab="gecmis">Maçlar</button>
+          <button data-tab="takim">Takımım</button>
+          <button data-tab="gol">Gol krallığı</button>
+        </div>
+        <div class="tab-body" id="tab-body"></div>
+      </aside>
+    </div>
+  </section>
+</div>
+
+<!-- MAÇ PENCERESİ -->
+<div id="match-modal" class="modal hidden">
+  <div class="modal-card match-card">
+    <div class="m-comp" id="m-comp"></div>
+    <div class="scoreboard">
+      <div class="sb-team" id="m-home"></div>
+      <div class="sb-mid">
+        <div class="sb-score" id="m-score">0 - 0</div>
+        <div class="sb-min" id="m-min">0'</div>
+        <div class="sb-pens hidden" id="m-pens"></div>
+      </div>
+      <div class="sb-team" id="m-away"></div>
+    </div>
+    <div class="m-bar"><div id="m-progress"></div></div>
+    <div class="m-feed" id="m-feed"></div>
+    <div class="m-after hidden" id="m-after"></div>
+    <div class="m-actions">
+      <button class="btn ghost" id="m-skip">Sonuca atla ⏭</button>
+      <button class="btn primary hidden" id="m-close">Devam</button>
+    </div>
+  </div>
+</div>
+
+<!-- GENEL PENCERE -->
+<div id="info-modal" class="modal hidden">
+  <div class="modal-card info-card">
+    <button class="x" id="info-x">✕</button>
+    <div id="info-body"></div>
+  </div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="data/index.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

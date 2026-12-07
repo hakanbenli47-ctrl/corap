@@ -1,0 +1,1187 @@
+## Eyüpspor
+DF|Arda Yavuz
+GK|Emre Bilgin
+DF|Anıl Yaşar
+DF|Jawad El Yamiq
+DF|Talha Ülvan
+MF|David Costa
+FW|Yusuf Barası
+MF|Abdelhamid Sabiri
+FW|Lenny Pintor
+MF|Charles-André Raux-Yao
+MF|Hamza Akman
+DF|Simone Giordano
+FW|Abdou Khadre Sy
+DF|Yiğit Demir
+MF|Taşkın İlter
+FW|Ahmed Abdullahi
+GK|Horațiu Moldovan
+DF|Zak Jules
+DF|Berhan Şatlı
+DF|Ömer Ceyhan
+FW|Musa Eren Karakaş
+MF|Mete Demir
+MF|Konrad Michalak
+FW|Christ Sadia
+MF|Chandrel Massanga
+FW|Bilal Boutobba
+GK|Umut Keseci
+DF|Diabel Ndoye
+## Alanyaspor
+GK|Mahmut Can Kara
+DF|Nuno Lima
+DF|Bedirhan Özyurt
+DF|Fidan Aliti
+MF|İbrahim Kaya
+MF|Enes Keskin
+FW|Omar Ben Ali
+MF|Ianis Hagi
+MF|Ruan
+FW|Meschak Elia
+MF|Emre Demir
+FW|Hwang Ui-jo
+FW|Arda Usluoğlu
+FW|Iván Cédric
+DF|Fatih Aksoy
+FW|Paolo Fernandes
+GK|Mert Bayram
+MF|İzzet Çelik
+FW|Şahin Dik
+MF|Arouna Soro
+MF|Gaius Makouta
+DF|Bilal Demirağ
+GK|Paulo Victor
+MF|Baran Ali Gezek
+MF|Maestro
+MF|Yusuf Özdemir
+DF|Florent Hadergjonaj
+## Konyaspor
+GK|Deniz Ertaş
+DF|Yasir Subaşı
+DF|Adil Demirbağ
+DF|Uğurcan Yazğılı
+FW|Tunahan Taşçı
+MF|Pedrinho
+MF|Deniz Türüç
+MF|Enis Bardhi
+DF|Guilherme
+GK|Bahadır Han Güngördü
+DF|Josip Ćalušić
+MF|Marko Jevtović
+MF|Diogo Gonçalves
+MF|Ufuk Akyol
+DF|Riechedly Bazoer
+MF|Jo Jin-ho
+DF|Rayyan Baniya
+DF|Yhoan Andzouana
+DF|Arif Boşluk
+GK|Egemen Aydın
+MF|Esat Buğa
+MF|Sander Svendsen
+DF|Adamo Nagalo
+FW|Jackson Muleka
+MF|Morten Bjørlo
+MF|Kazeem Olaigbe
+MF|Melih İbrahimoğlu
+FW|Blaž Kramer
+## Çaykur Rizespor
+DF|Husniddin Aliqulov
+DF|Attila Mocsi
+DF|Tayyip Talha Sanuç
+MF|Moussa Diakité
+MF|Valentin Mihăilă
+MF|Dal Varešanović
+FW|Ali Sowe
+MF|Ibrahim Olawoyin
+FW|Adedire Mebude
+MF|Taylan Antalyalı
+DF|Zakaria Ariss
+DF|Umut Erdem
+MF|Qazim Laçi
+DF|Siaka Bakayoko
+FW|Ahmed Kutucu
+FW|Gennaro Borrelli
+GK|Zafer Görgen
+GK|Hasan Döne
+DF|Taha Şahin
+MF|Emirhan Yılmaz
+FW|Iustin Doicaru
+DF|Mithat Pala
+MF|Can Bozdoğan
+GK|Yahia Fofana
+FW|Mustafa Coşkun Tosun
+DF|Modibo Sagnan
+DF|Yakup Ayan
+GK|Efe Doğan
+FW|Emrecan Bulut
+## Gaziantep FK
+GK|Kacper Tobiasz
+GK|Ataberk Dadakdeniz
+GK|Cemilhan Aslan
+DF|Luis Pérez
+DF|Arda Kızıldağ
+DF|Efe Sarıkaya
+DF|Myenty Abena
+DF|Deian Sorescu
+DF|Abakar Sylla
+DF|Kerim Çalhanoğlu
+DF|Sabahattin Destici
+DF|Florin Ștefan
+DF|Nazım Sangaré
+MF|Drissa Camara
+MF|Ulrich Meleke
+MF|Juninho Bacuna
+MF|Victor Gidado
+MF|Kacper Kozłowski
+MF|Mirza Cihan
+MF|Karamba Gassama
+MF|Alexandru Maxim
+MF|Ali Osman Kalın
+MF|Ogün Özçiçek
+FW|Trivante Stewart
+FW|Serdar Dursun
+FW|Sontje Hansen
+FW|Enver Kulašin
+FW|Halil Dervişoğlu
+FW|Fuat Bavuk
+FW|Muhammet Akmelek
+FW|Kadir Gümüş
+## Kocaelispor
+GK|Aleksandar Jovanović
+DF|Anfernee Dijksteel
+DF|Muharrem Cinan
+DF|Tanguy Zoukrou
+DF|Emir Ortakaya
+DF|Matej Maglica
+FW|Dan Agyei
+MF|Tobias Gulliksen
+FW|Bruno Petković
+FW|Gonçalo Sousa
+MF|Show
+FW|Arda Özyar
+MF|Haydar Karataş
+MF|Mahamadou Susoho
+DF|Massadio Haïdara
+DF|Uğur Kaan Yıldız
+GK|Onurcan Piri
+FW|Metehan Altunbaş
+MF|Ege Bilim
+MF|Makana Baku
+DF|Onur Öztonga
+MF|Tayfur Bingöl
+GK|Serhat Öztaşdelen
+MF|Bedirhan Yıldız
+FW|Florian Ayé
+FW|Rigoberto Rivas
+## Amedspor
+DF|Miraç Acer
+DF|David Bates
+DF|Lumbardh Dellova
+MF|Cem Üstündag
+MF|Ermal Krasniqi
+MF|Furkan Soyalp
+FW|Samuel Ballet
+FW|Yira Sor
+DF|Umut Meraş
+MF|Gökhan Gül
+FW|Muhammed Yıldırım
+DF|Mehmet Yeşil
+MF|Rayan Raveloson
+GK|Burak Bozan
+DF|Amadou Cissé
+GK|Alban Lafont
+FW|Mbaye Diagne
+DF|Kahraman Demirtaş
+FW|Mohamed Khalil
+DF|Ali Turap Bülbül
+MF|Dia Saba
+MF|Rayan Lutin
+MF|Berk Kızıldemir
+FW|Gift Orban
+GK|Veysel Sapan
+DF|Berat Perçin
+## Gençlerbirliği
+GK|Gökhan Akkan
+DF|Thalisson
+DF|Hamza Aydar
+DF|Žan Žužek
+MF|Peter Etebo
+DF|Dimitrios Goutas
+MF|Tiago Gouveia
+MF|Ensar Kemaloğlu
+MF|Franco Tongya
+DF|Pedro Pereira
+MF|Adama Traoré
+MF|Moussa Kyabou
+MF|Cheikh Niasse
+FW|Sékou Koïta
+MF|Oğulcan Ülgün
+MF|Ousmane Diabaté
+FW|Prince Martor Jr.
+MF|Salih Uçan
+DF|Ensar Çavuşoğlu
+GK|İrfan Can Eğribayat
+DF|Abdurrahim Dursun
+DF|Fıratcan Üzüm
+DF|Metehan Baltacı
+FW|Ayaz Özcan
+DF|Kévin Rodrigues
+MF|Dilhan Demir
+DF|Berat Can Sebat
+MF|Göktuğ Erdem
+DF|Emirhan Ünal
+DF|Arda Çağan Çelik
+GK|Berk Deniz Çukurcu
+FW|Arda Akgül
+## Erzurumspor FK
+GK|Ertuğrul Taşkıran
+DF|Festy Ebosele
+DF|Yakup Kırtay
+DF|Amar Gërxhaliu
+MF|Brandon Baiye
+MF|Sefa Akgün
+FW|Gyrano Kerk
+FW|Eren Tozlu
+DF|Guram Giorbelidze
+GK|Erkan Anapa
+DF|Nihad Mujakić
+FW|Ibrahim Diabate
+FW|Miguel Cardoso
+MF|Emirhan Acar
+DF|Mustafa Yumlu
+DF|Cengizhan Bayrak
+DF|Ömer Arda Kara
+GK|Matija Orbanić
+MF|Elisha Owusu
+DF|Orhan Ovacıklı
+FW|Martín Rodríguez
+MF|Lawrence Agyekum
+FW|Nariman Akhundzade
+FW|Mustafa Fettahoğlu
+GK|Şerefhan Sağlık
+DF|Emre Erdem
+DF|Taha Rençber
+## Marítimo
+GK|Gonçalo Tabuaço
+DF|Igor Julião
+DF|Nathanael Ogbeta
+DF|Rafael Fernandes
+DF|Nilton Varela
+MF|Rodrigo Andrade
+FW|Enrique Zauner
+MF|Maxime Dominguez
+FW|José Melro
+MF|Martín Tejón
+FW|Simo Bouzaidi
+FW|Mons Bassouamina
+GK|Alfonso Pastor
+MF|Raphael Guzzo
+DF|Tomás Tavares
+MF|Francisco Silva
+FW|Adrián Butzke
+MF|Vladan Danilović
+FW|Francisco Gomes
+MF|Ibrahim Alani
+DF|Gábor Szalai
+DF|Paulo Henrique
+MF|Yellu Santiago
+FW|Samuel Bamba
+GK|Fran Vieites
+GK|Kimiss Zavala
+FW|Bryan Limbombe
+DF|Romain Correia
+MF|Israel Ayuma
+MF|Nélio Batista
+FW|Maurice Boakye
+## Académico de Viseu
+GK|Marcos Lavín
+DF|Nikos Michelis
+DF|Miguel Ángel Brau
+DF|Pedro Barcelos
+MF|André Ceitil
+MF|Luís Silva
+MF|Cihan Kahraman
+FW|Mohamed Bouldini
+FW|Álvaro Zamora
+GK|Juan Soriano
+MF|Soufiane Messeguem
+FW|Valery Fernández
+MF|Cristian Ferreira
+DF|Tomás Domingos
+MF|Nils Mortimer
+MF|Andro Babić
+FW|João Guilherme
+FW|André Clóvis
+DF|Anthony Correia
+DF|Rúben Pereira
+MF|Alejandro Mestanza
+FW|Lorougnon Gohi
+MF|Tomás Silva
+DF|Gu Costa
+GK|Matheus Sampaio
+DF|Igor Milioransa
+DF|Robinho
+FW|Paulinho
+GK|Raphael Nunes
+DF|Hugo Gambor
+GK|Ewerton
+## ADO Den Haag
+GK|Kilian Nikiema
+DF|Othniël Raterink
+DF|Pascal Mulder
+DF|Matteo Waem
+DF|Jonas Jensen-Abbew
+FW|Daryl van Mieghem
+MF|Jan Žambůrek
+FW|Jesse Bal
+FW|Illaijh de Ruijter
+FW|Evan Rottier
+GK|Sem Eekhout
+MF|Mylian Jimenez
+DF|Milan Hokke
+MF|Finn de Bruin
+FW|Jalen Hawkins
+DF|Sekou Sylla
+FW|Luka Reischl
+GK|Caleb Kramer
+FW|Cameron Peupion
+DF|Lasse Wilhelm
+GK|Niclas Thiede
+MF|Juho Kilo
+FW|Nigel Thomas
+FW|Dani van Loenen
+MF|Matěj Šín
+DF|Sanyika Bergtop
+FW|Yannick Eduardo
+FW|Donát Bárány
+## Telstar
+GK|Ronald Koeman Jr.
+DF|Jeff Hardeveld
+DF|Gerald Alders
+DF|Abdelnour Soualhia
+DF|Prince Aning
+MF|Isaiah Ahmed
+FW|Rui Mendes
+FW|Emirhan Demircan
+FW|Jelani Seedorf
+MF|Tyrone Owusu
+FW|Soufiane Hetli
+GK|Finn Mulder
+MF|Harrie Kuster
+DF|Nigel Ogidi Nwankwo
+MF|Nils Rossen
+DF|Gabi Caschili
+MF|Fabiano Rust
+GK|Daan Reiziger
+FW|Fofin Turay
+MF|Noach Shenkman
+DF|Abdelrafie Benzzine
+DF|Yamano Olfers
+FW|Patrick Brouwer
+MF|Rojendro Oudsten
+DF|Marvin Peersman
+DF|Sem Valk
+## Slovan Bratislava
+GK|Aleksandar Popović
+DF|Samuel Kozlovský
+MF|Peter Pokorný
+MF|Rahim Ibrahim
+DF|Kevin Wimmer
+MF|Artur Gajdoš
+FW|Mykola Kukharevych
+FW|Nino Marcelli
+MF|Tigran Barseghyan
+DF|Kenan Bajrić
+FW|Roman Čerepkai
+FW|Alasana Yirajang
+DF|Svetozar Marković
+DF|Jurij Medveděv
+FW|Manasse Kianga
+MF|Alen Mustafić
+FW|Suleiman Camara
+FW|Matúš Tomáško
+DF|César Blackman
+FW|Alexej Maroš
+FW|Adam Griger
+GK|Matúš Macík
+DF|Sandro Cruz
+MF|Cristian Martínez
+GK|Dominik Takáč
+MF|Danylo Ihnatenko
+MF|Daiki Matsuoka
+FW|Kelvin Ofori
+FW|Andraž Šporar
+DF|Sahmkou Camara
+## Sabah FK
+GK|Amin Ramazanov
+DF|Steve Solvet
+DF|Aden McCarthy
+DF|Rahman Dashdamirov
+MF|Abdulakh Khaybulayev
+MF|Umarali Rakhmonaliev
+FW|Christian Nwachukwu
+MF|Khayal Aliyev
+MF|Aleksey Isayev
+MF|Kaheem Parris
+MF|Ivan Lepinjica
+MF|Rauf Rustamli
+DF|Tellur Mutallimov
+FW|Joy-Lance Mickels
+MF|Veljko Simić
+MF|Zinédine Ould Khaled
+FW|Younes Lachaab
+DF|Tymoteusz Puchacz
+DF|Erivaldo Almeida
+FW|Xander Severina
+DF|Japhet Dungus
+DF|Godfred Boakye
+DF|Akim Zedadka
+MF|Rodrigo Fernandes
+MF|Jafar Mukhtarov
+GK|Stas Pokatilov
+GK|Ravan Mirzammadov
+MF|Shahin Ibrahimov
+FW|Orphé Mbina
+## Samsunspor
+GK|Okan Kocuk
+DF|Joe Mendes
+DF|Igor Drapiński
+MF|Elliot Watt
+MF|Celil Yüksel
+FW|Elayis Tavsan
+MF|Samed Onur
+FW|Marius Mouandilmadji
+MF|Tanguy Coulibaly
+MF|Emre Kılınç
+GK|Efe Yiğit Üstün
+FW|Fatih Kaya
+FW|Jaurès Assoumou
+DF|Strahinja Eraković
+DF|Logi Tómasson
+MF|Oskar Øhlenschlæger
+MF|Yalçın Kayan
+DF|Yunus Emre Çift
+DF|Enes Albak
+GK|Bilal Bayazıt
+FW|Saikuba Jarju
+DF|Gabriele Guarino
+MF|Anto Sekongo
+DF|Mustafa Tan
+MF|Afonso Sousa
+DF|Bedirhan Çetin
+GK|Efe Berat Töruz
+DF|Kerem Fidan
+FW|Mohamed Bayo
+## Göztepe
+GK|Arda Özçimen
+MF|Arda Okan Kurtulan
+DF|Allan Godói
+DF|Taha Altıkardeş
+MF|Rhaldney
+MF|Alex Matos
+FW|André Henrique
+MF|Alexis Antunes
+FW|Juan
+MF|Efkan Bekiroğlu
+DF|Richard Akonnor
+DF|Ege Yıldırım
+FW|Bekir Turaç Böke
+DF|Ogün Bayrak
+FW|Gökdeniz Bayrakdar
+MF|Tino Anjorin
+DF|Noah Sonko Sundberg
+DF|Novatus Miroshi
+GK|Nevzat Üzel
+FW|Sinclair Armstrong
+DF|Furkan Bayır
+GK|Luka Gugeshashvili
+DF|Malcom Bokele
+FW|Ibrahim Sabra
+GK|Mehmet Şamil Öztürk
+FW|Janderson
+## Kasımpaşa
+GK|Andreas Gianniotis
+DF|Cláudio Winck
+DF|Adem Arous
+DF|Jakob Jessen
+MF|Ali Yavuz Kol
+MF|Atakan Müjde
+FW|Adrian Benedyczak
+MF|Haris Hajradinović
+FW|Thiemoko Diarra
+MF|Mortadha Ben Ouanes
+DF|Kévin Mouanga
+MF|Andri Fannar Baldursson
+FW|Jesurun Rak-Sakyi
+MF|Marcus Rafferty
+DF|Kamil Ahmet Çörekçi
+FW|Sinan Alkaş
+DF|Salih Arıcı
+GK|Ali Emre Yanar
+MF|Kerem Demirbay
+DF|Matei Ilie
+DF|Taylan Aydın
+DF|Ahmet Taha Dağbaşı
+GK|Ramazan Özkanlı
+MF|Fousseni Diabaté
+DF|Sercan Deniz
+DF|Ayberk Karapo
+FW|Güven Yalçın
+MF|Elson Mendes
+GK|Ege Albayrak
+MF|Emirhan Boz
+FW|Muhammed Emin Bektaş
+DF|Godfried Frimpong
+FW|Emirhan Yiğit
+DF|Ömer Bayram
+## LASK
+GK|Lukas Jungwirth
+DF|George Bello
+DF|Miguel Freckleton
+DF|Xavier Mbuyamba
+MF|Art Smakaj
+MF|Melayro Bogarde
+FW|Samuel Adeniran
+FW|Moses Usor
+MF|Kryštof Daněk
+MF|Robert Ljubičić
+FW|Saša Kalajdžić
+MF|Mohamed Sanogo
+DF|Andrés Andrade
+MF|Alessandro Schöpf
+DF|Kasper Jørgensen
+DF|Manoël Verhaeghe
+FW|Ramiz Harakaté
+MF|Daniel Elfadli
+DF|Yvan Dibango
+FW|Christoph Lang
+DF|Florian Flecker
+MF|Sascha Horvath
+GK|Tobias Schützenauer
+FW|Filip Perović
+DF|Alemão
+GK|Fabian Schillinger
+DF|Cheikne Kébé
+## Brest
+GK|Egil Selvik
+DF|Bradley Locko
+DF|Gautier Lloris
+DF|Brendan Chardonnet
+MF|Mamady Diambou
+MF|Joseph Nonge
+MF|Hugo Magnetti
+FW|Giovani Versini
+FW|Noah Edjouma
+DF|Luck Zogbé
+MF|Joris Chotard
+GK|Noé Poillion
+FW|Mama Baldé
+DF|Justin Bourgault
+FW|Ludovic Ajorque
+MF|Kamory Doumbia
+MF|Lucas Tousart
+GK|Mathieu Patouillet
+FW|Mathis Lainé
+FW|Djylian N'Guessan
+GK|Romain Cagnon
+DF|Raphaël Le Guen
+DF|Kenny Lala
+FW|Pathé Mboup
+## Le Mans
+GK|Ewan Hatfout
+DF|Harold Voyer
+MF|Edwin Quarshie
+FW|Billal Brahimi
+MF|Alexandre Lauray
+FW|Antoine Rabillard
+MF|Jean Vercruysse
+MF|Adil Bourabaa
+DF|João Almeida
+FW|Habib Diallo
+FW|Louis Mafouta
+DF|Noa Boissé
+DF|Raúl Torrente
+DF|Samuel Yohou
+DF|Lucas Buades
+DF|Djibril Sidibé
+FW|William Harhouz
+DF|Théo Eyoum
+DF|Lucas Calodat
+MF|Daouda Traoré
+FW|Dame Gueye
+DF|Rayan Bamba
+MF|Martin Rossignol
+FW|Erwan Colas
+MF|Lucas Bretelle
+GK|Augustin Delbecque
+DF|Yasser Larouci
+GK|Nicolas Kocik
+FW|Enzo Vagner
+## Vitória SC
+GK|Juan Castillo
+GK|Oliwier Zych
+GK|Lucas Furtado
+DF|Miguel Maga
+DF|Óscar Rivas
+DF|Ahmed Sidibé
+DF|João Mendes
+DF|Yeimar Mosquera
+DF|Tony Strata
+DF|Thiago Balieiro
+DF|Francisco Dias
+MF|Matija Mitrović
+MF|Gonçalo Nogueira
+MF|Beni Mukendi
+MF|Miguel Nogueira
+MF|Victor Andersson
+MF|Samu
+MF|Lohann Doucet
+MF|Santi Verdi
+MF|Rica Rocha
+FW|Oumar Camara
+FW|Gustavo Silva
+FW|Telmo Arcanjo
+FW|Alioune Ndoye
+FW|Patrick Ouotro
+## FC Famalicão
+GK|Ivan Zlobin
+DF|Gustavo Garcia
+DF|Leo Realpe
+DF|Finn van Breemen
+DF|Leny Meyer
+MF|Tom van de Looi
+FW|Sorriso
+MF|Marcos Peña
+FW|Umar Abubakar
+MF|Pedro Santos
+FW|Óscar Aranda
+MF|Mathias De Amorim
+DF|Víctor Rofino
+DF|Rodrigo Pinheiro
+FW|Roméo Beney
+MF|Paulo Moreira
+MF|Tamás Szűcs
+GK|Gabriel Cabral
+FW|Gil Dias
+MF|Mathis Jangéal
+GK|Lazar Carević
+DF|Pedro Bondo
+DF|Vojin Serafimović
+FW|Patricio Salas
+DF|Matheus Mattara
+MF|Gonzalo Pastor
+MF|Lamine Beye
+FW|Georgios Koutsias
+FW|Rudi Almeida
+## Rio Ave
+GK|Cezary Miszta
+DF|Zé Carlos
+DF|Simón García
+MF|Andreas Ntoi
+DF|Nelson Abbey
+FW|Diogo Bezerra
+MF|Ryan Guilherme
+FW|Tamble Monteiro
+MF|Brandon Aguilera
+FW|Jalen Blesa
+DF|Julien Lomboto
+DF|Jakub Brabec
+DF|Marios Vrousai
+MF|Malik Sellouki
+DF|João Tomé
+FW|Radek Šiler
+GK|Kevin Chamorro
+DF|Francisco Petrasso
+DF|Pedro Amaral
+FW|Tobías Medina
+FW|Roland Galčík
+GK|Vítor Hugo
+DF|Gustavo Mancha
+MF|Tamás Nikitscher
+MF|Georgios Liavas
+FW|Samuel Alves
+DF|Caike
+MF|Antoine Wenck
+FW|Dario Špikić
+MF|Miguel Patrício
+FW|Sebastian Clemmensen
+MF|Diogo Nascimento
+GK|Ennio van der Gouw
+## Estoril Praia
+GK|Joel Robles
+DF|Ricard Sánchez
+DF|Fernando Medrano
+DF|Ferro
+DF|Antef Tsoungui
+FW|André Lacximicant
+MF|Xeka
+MF|Jordan Holsgrove
+FW|Khayon Edwards
+MF|João Carvalho
+FW|Yanis Begraoui
+DF|Ismael Sierra
+GK|Martin Turk
+FW|Peixinho
+DF|Gonçalo Costa
+DF|Tiago Parente
+DF|Diogo Brasido
+DF|Pedro Carvalho
+GK|Diogo Dias
+DF|Stelios Andreou
+DF|Samuel Amissah
+DF|Jordan Arnolin
+GK|Fletcher Smythe-Lowe
+MF|Luís Gomes
+MF|Tiago Brito
+DF|Fabrício Garcia
+FW|Rafik Guitane
+## Gil Vicente
+GK|André Picornell
+DF|José Silva
+DF|Antonio Espigares
+DF|Marvin Elimbi
+MF|Zé Carlos
+FW|Tidjany Touré
+MF|Mohamed Bamba
+FW|Walace França
+MF|Santi García
+FW|Joelson Fernandes
+MF|Andreas Lausen
+FW|Sergio Bermejo
+MF|Guilherme Gomes
+MF|Gil Martins
+FW|Héctor Hernández
+DF|Weverson
+FW|Agustín Moreira
+GK|Lucão
+MF|Martín Fernández
+DF|Jonathan Buatu
+GK|Tiago Ferreira
+DF|David Moreira
+DF|Ricardo Esgaio
+FW|Murilo Costa
+MF|Gonçalo Maia
+MF|Diogo Prioste
+MF|Bassco Soyer
+GK|Samuel Portugal
+DF|Arthur Tchaptchet
+FW|Mohamed Kaba
+## Casa Pia AC
+GK|Patrick Sequeira
+DF|Khaly
+DF|João Goulart
+DF|Abdu Conté
+DF|José Fonte
+FW|Kélian Nsona
+MF|Rafael Brito
+FW|Dailon Livramento
+MF|João Marques
+FW|Korede Osundina
+FW|Xander Severina
+DF|André Geraldes
+DF|Kevin Prieto
+FW|Tiago Morais
+MF|Iyad Mohamed
+DF|Kaique Rocha
+FW|Jérémy Livolant
+GK|Rodrigo Moura
+FW|Kiki Silva
+GK|Ricardo Batista
+MF|Seba Pérez
+DF|David Sousa
+DF|Gaizka Larrazabal
+DF|Pedro Rosas
+MF|Lawrence Ofori
+FW|Cassiano
+GK|Ivan Mandić
+FW|Claudio Mendes
+## Arouca
+GK|Jakub Vinarčík
+DF|Leo Shahar
+DF|José Fontán
+DF|Diogo Monteiro
+DF|Boris Popović
+MF|Espen van Ee
+MF|Naïs Djouahra
+MF|Taichi Fukui
+FW|Fally Mayulu
+MF|Pablo Gozálbez
+FW|Miguel Puche
+GK|Ignacio de Arruabarrena
+MF|Lee Hyun-ju
+DF|Javi Sánchez
+FW|Iván Barbero
+DF|Orest Lebedenko
+FW|Alfonso Trezza
+MF|Gabriel Rukavina
+MF|Mateo Flores
+FW|Dylan Nandín
+FW|Brian Mansilla
+DF|Tiago Esgaio
+DF|Mario Climent
+GK|Martim Duarte
+FW|Park Si-hoo
+MF|Pedro Santos
+## Moreirense
+GK|Aranha
+DF|Leandro
+DF|Kevyn Monteiro
+MF|Mateja Stjepanović
+FW|Alexandre Parsemain
+FW|Kiko Bondoso
+FW|Landerson
+GK|André Ferreira
+MF|Vasco Sousa
+DF|Álvaro Martínez
+MF|João Veloso
+MF|Rodri
+MF|Nile John
+MF|Afonso Assis
+DF|Maracás
+DF|Kiko
+MF|Jimi Gower
+DF|Janderson
+MF|Michael Dacosta
+MF|Guilherme Liberato
+DF|Gilberto Batista
+DF|Dinis Pinto
+FW|Koby Mottoh
+FW|Yan Maranhão
+MF|Manuel Mendonça
+## Santa Clara
+GK|Gabriel Batista
+DF|Diogo Calila
+DF|Pedro Pacheco
+DF|Guilherme Romão
+FW|Elias Manoel
+MF|Pedro Ferreira
+FW|Gabriel Silva
+FW|Brenner Lucas
+GK|Neneca
+FW|João Costa
+DF|Frederico Venâncio
+DF|Sidney Lima
+FW|Fernando
+FW|Vitinho
+DF|MT
+MF|Darlan
+FW|Gonçalo Paciência
+DF|Lucas Soares
+DF|Marcos Victor
+FW|Rildo
+FW|Welinton Torrão
+DF|Paulo Victor
+MF|Djé
+FW|Vinícius Lopes
+MF|Andrey
+DF|Henrique Silva
+## Estrela Amadora
+GK|David Grilo
+GK|Léo Linck
+GK|Diogo Pinto
+DF|Lucas Mincarelli
+DF|Bernardo Schappo
+DF|Stefan Leković
+DF|Jefferson Encada
+DF|Max Scholze
+DF|Luan Patrick
+DF|Rafa Soares
+DF|Atanas Chernev
+MF|Kevin Höög Jansson
+MF|Robinho
+MF|Lovro Zvonarek
+MF|Vuk Pavićević
+MF|Joan Jordán
+MF|Tom Moustier
+MF|Eddy Doué
+MF|Emerson Vanga
+MF|Santiago Serra
+FW|Ianis Stoica
+FW|Rodrigo Dudok
+FW|Jeremy Arévalo
+FW|Leandro Antonetti
+FW|Yang Si-Woo
+FW|René Mitongo
+FW|Henrique Poniewas
+FW|Alisson Souza
+FW|Bénito
+FW|Abraham Marcus
+## FC Alverca
+GK|Noah Raveyre
+DF|Nabil Touaizi
+DF|Julián Martínez
+DF|Yaya Bojang
+MF|Sabit Abdulai
+MF|Davy Gui
+MF|André Vidigal
+MF|Vasco Moreira
+FW|Vivaldo Semedo
+FW|Chiquinho
+MF|Cédric Nuozzi
+DF|Isaac James
+DF|Steven Baseya
+DF|Ikker Julian
+FW|Samy Merheg
+MF|Zakaria Kassary
+FW|Dawda Camara
+DF|Diogo Spencer
+DF|Sergi Gómez
+FW|Figueiredo
+GK|André Paulo
+DF|Mofe Jemide
+MF|Ian Luccas
+MF|Matheus França
+DF|Toni Tamarit
+GK|Matheus Mendes
+DF|Bastien Meupiyou
+MF|Rayan Lucas
+DF|Francisco Chissumba
+DF|Óscar Torrellas
+MF|Tiago Octávio
+GK|Jhonatan
+MF|Zé Rafael
+## FC Twente
+GK|Lars Unnerstall
+DF|Michał Rosiak
+DF|Robin Pröpper
+DF|Ruud Nijstad
+MF|Ramiz Zerrouki
+FW|Marko Pjaca
+MF|Daouda Weidmann
+FW|Wout Weghorst
+FW|Younes Taha
+FW|Daan Rots
+MF|Kristian Hlynsson
+GK|Joël Drommel
+FW|Filip Thorvaldsen
+MF|Jordy Bawuah
+MF|Thomas van den Belt
+GK|Remko Pasveer
+DF|Stav Lemkin
+DF|Krzysztof Kurowski
+FW|Lucas Vennegoor of Hesselink
+MF|Sondre Ørjasæter
+DF|Bart van Rooij
+DF|Aske Adelgaard
+GK|Yannick Gerritsen
+MF|Arno Verschueren
+FW|Naci Ünüvar
+DF|Max Bruns
+MF|Gijs Besselink
+MF|Juliën Mesbahi
+## Sparta Rotterdam
+GK|Filip Bednarek
+GK|Michael Brouwer
+GK|Pascal Kuiper
+DF|Bas Kuipers
+DF|Max de Ligt
+DF|Lushendry Martes
+DF|Bruno Martins Indi
+DF|Teo Quintero
+DF|Boyd Reith
+DF|Nick Verschuren
+DF|Giannino Vianello
+DF|Marvin Young
+MF|Julian Baas
+MF|Isaac Babadi
+MF|Robin van Cruijsen
+MF|Cedric Hatenboer
+MF|Shunsuke Mito
+MF|Alwande Roaldsøy
+MF|Jens Toornstra
+FW|Mitchell van Bergen
+FW|Joel Ideho
+FW|Andrej Kostić
+FW|Casper Terho
+FW|Milan Zonneveld
+## Go Ahead Eagles
+GK|Kjetil Haug
+DF|Alfons Sampsted
+DF|Gerrit Nauber
+DF|Joris Kramer
+DF|Dean James
+DF|Tino Jukić
+MF|Evert Linthorst
+FW|Stefán Ingi Sigurðarson
+FW|Søren Tengstedt
+FW|Oskar Sivertsen
+MF|Robbin Weijenberg
+FW|Victor Edvardsen
+MF|Mathis Suray
+FW|Richonell Margaret
+DF|Eus Waayers
+MF|Melle Meulensteen
+GK|Nick Marsman
+FW|Thibo Baeten
+DF|Giovanni van Zwam
+DF|Julius Dirksen
+DF|Tomas Galvez
+DF|Pim Saathof
+FW|Erik Flataker
+GK|Thomas Hulleman
+DF|Dani Tijman
+FW|Ofosu Boakye
+GK|Nando Verdoni
+MF|Yassir Salah Rahmouni
+DF|Terence Lantveld
+## Fortuna Sittard
+GK|Luuk Koopmans
+DF|Siebe Wylin
+DF|Rodrigo Guth
+MF|Yassin Oukili
+DF|Syb van Ottele
+FW|Kristoffer Peterson
+MF|Jasper Dahlhaus
+FW|Anthony Descotte
+FW|Ole Romeny
+DF|Ivo Pinto
+MF|Sven Simons
+DF|Nick de Groot
+MF|Édouard Michut
+FW|Shiloh 't Zand
+MF|Philip Brittijn
+FW|Lequincio Zeefuik
+DF|Justin Hubner
+GK|Mattijs Branderhorst
+GK|Kaylen
+MF|Moussa Gbemou
+DF|Iván Márquez
+MF|Mohamed Ihattaren
+## PEC Zwolle
+GK|Jasper Schendelaar
+DF|Sherel Floranus
+DF|Olivier Aertssen
+DF|Tijs Velthuis
+DF|Jan Bürger
+FW|Younes Namli
+MF|Tobias Sommer
+FW|Elias Sørensen
+FW|Koen Kostons
+FW|Dylan Mbayo
+GK|Tom de Graaff
+FW|Sydney van Hooijdonk
+FW|Odysseus Velanas
+MF|Gabriël Reiziger
+FW|Ibrahim Cissoko
+DF|Nick Viergever
+MF|Thijs Oosting
+MF|Jadiel Pereira da Gama
+DF|Simon Graves
+MF|Ryan Thomas
+DF|Damian van der Haar
+MF|Nick Fichtinger
+MF|Gilles van der Wal
+MF|Givaro Rahajaän
+GK|Duke Verduin
+MF|Filip Krastev
+## Willem II
+GK|Thomas Didillon-Hödl
+DF|Alessandro Ciranni
+DF|Finn Stam
+DF|Justin Hoogma
+DF|Hidde ter Avest
+MF|Calvin Twigt
+FW|Jaden Slory
+MF|Kasper Boogaard
+FW|Devin Haen
+MF|Jari Schuurman
+FW|Armin Ćulum
+DF|Jens Mathijsen
+DF|Amine Et-Taïbi
+FW|Chido Obi
+MF|Anass Zarrouk
+MF|Uriël van Aalst
+MF|Thijs Muller
+GK|Wouter van der Steen
+DF|Per van Loon
+DF|Maxim Dekker
+DF|Nathan Tjoe-A-On
+GK|Maxime Delanghe
+FW|Thomas Verheydt
+GK|Karst de Leeuw
+MF|Vito van Crooij
+MF|Amine Lachkar
+FW|Eser Gürbüz
+MF|Tonny Vilhena
+DF|Mats Lemmens
+## FC Groningen
+GK|Etienne Vaessen
+DF|Wouter Prins
+DF|Thijmen Blokzijl
+DF|Márk Csinger
+DF|Marco Rente
+MF|Travis Hernes
+MF|Tika de Jonge
+FW|Brynjólfur Willumsson
+FW|Jacob Ondrejka
+DF|Nikolas Brandis
+GK|Lovro Štubljar
+MF|Jorg Schreuders
+DF|Elvis van der Laan
+MF|Alvin Nordin
+MF|David van der Werff
+MF|Tygo Land
+FW|Oskar Zawada
+FW|Nils Eggens
+DF|Malcolm Jeng
+MF|Pelle Clement
+FW|Thom van Bergen
+DF|Tyrique Mercera
+GK|Pelle Boevink
+GK|Rijk Janse
+DF|Hans Hateboer
+FW|Ryan Metu
+DF|Jesper Mosselaar
+## Excelsior
+GK|Stijn van Gassel
+DF|Ilias Bronkhorst
+DF|Rick Meissen
+DF|Casper Widell
+DF|Stan Henderikx
+MF|Adam Carlén
+FW|Emil Hansson
+MF|Mathijs Tielemans
+FW|Szymon Włodarczyk
+MF|Noah Naujoks
+FW|Gyan de Regt
+DF|Arthur Zagré
+DF|Lewis Schouten
+DF|Simon Janssen
+GK|Calvin Raatsie
+MF|Lennard Hartjes
+MF|Irakli Yegoian
+FW|Miliano Jonathans
+FW|Nesto Groen
+FW|Mike van Duinen
+FW|Derensili Sanches Fernandes
+FW|Jerolldino Bergraaf
+GK|Tijmen Holla
+## SC Cambuur
+GK|Thijs Jansen
+DF|Devid Eugene Bouah
+DF|Jorn Berkhout
+DF|Ismaël Baouf
+MF|Wout Asselman
+DF|Jamal Amofa
+FW|Sami Bouhoudane
+MF|Nicky Souren
+FW|Skye Vink
+MF|Rafik El Arguioui
+FW|Ilyes Hamache
+FW|Nicolas Binder
+DF|Billy van Duijl
+FW|Fabian Kvam
+DF|Rik Mulders
+MF|Ethan Apkakou
+MF|Wiebe van der Heide
+FW|Danyello Look
+MF|Daan Visser
+GK|Jasper Meijster
+GK|Luca Plogmann
+DF|Lucas Jetten
+GK|Matthijs Kalisvaart
+DF|Wiebe Kooistra
+DF|Morgan Costarelli
+FW|Iwan Henstra
+FW|Jason Ceka
+MF|Mathieu Maertens
