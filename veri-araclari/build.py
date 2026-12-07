@@ -49,9 +49,37 @@ for p in ds['players']:
     for key in {' '.join(norm(p['name'])), ' '.join(norm(p['fullName']))}:
         global_index.setdefault(key, []).append(p)
 
+import csv
+KNOWN = {}
+for _f in ['england1', 'spain1', 'italy1', 'germany1', 'france1']:
+    _fp = '/tmp/ds/alexkozlov0407-bit_ea-fc-27-manager-career/players/%s.csv' % _f
+    if os.path.exists(_fp):
+        for _r in csv.DictReader(open(_fp, encoding='utf-8')):
+            if _r['info.name.knownas'].strip():
+                KNOWN[int(_r['info.playerid'])] = _r['info.name.knownas'].strip()
+NAME_FIX = {'Leroy Aziz Sané': 'Leroy Sané', 'Marco Asensio Willemsen': 'Marco Asensio', 'Andoni Gorosabel Espinosa': 'Andoni Gorosabel',
+ 'Arnau Martínez López': 'Arnau Martínez', 'Borja Sainz Eguskiza': 'Borja Sainz', 'Bryan Zaragoza Martínez': 'Bryan Zaragoza',
+ 'Gabriel Veiga Novas': 'Gabri Veiga', 'Iván Fresneda Corraliza': 'Iván Fresneda', 'Iñigo Martínez Berridi': 'Iñigo Martínez',
+ 'Jan Virgili Tenas': 'Jan Virgili', 'Marc Casadó Torras': 'Marc Casadó', 'Mikel Merino Zazón': 'Mikel Merino',
+ 'Nicolás González Iglesias': 'Nico González', 'Pau Francisco Torres': 'Pau Torres', 'Pedro Antonio Porro Sauceda': 'Pedro Porro',
+ 'Robert Lynch Sánchez': 'Robert Sánchez', 'Samuel Omorodion Aghehowa': 'Samu Omorodion', 'Sergio Altimira Clavell': 'Sergio Altimira',
+ 'Víctor Gómez Perea': 'Víctor Gómez', 'Kouadio Manu Koné': 'Manu Koné', 'Reinildo Isnard Mandava': 'Reinildo',
+ 'Norberto Gomes Betuncal': 'Beto', 'Geny Cipriano Catamo': 'Geny Catamo', 'Ederson Moraes': 'Ederson', 'Fábio Tavares': 'Fabinho',
+ 'Heung Min Son': 'Son Heung-min', 'Kim Min Jae': 'Kim Min-jae', 'Lee Kang In': 'Lee Kang-in', 'In Beom Hwang': 'Hwang In-beom',
+ 'Lee Jae Sung': 'Lee Jae-sung', 'Rafael Leão': 'Rafael Leão'}
+def disp_name(p):
+    return NAME_FIX.get(_disp_name(p), _disp_name(p))
+def _disp_name(p):
+    if p['eaId'] in KNOWN:
+        return KNOWN[p['eaId']]
+    t = p['name'].split()
+    if NAT_FIX.get(p['nationality'], p['nationality']) in ('Brazil', 'Portugal') and len(t) >= 3:
+        return t[0] + ' ' + t[-1]
+    return p['name']
+
 def conv(p):
     pos = p['primaryPosition'] if p['primaryPosition'] in LINE else 'CM'
-    return [p['name'], pos, int(p['overall']), int(p['age'] or 0), NAT_FIX.get(p['nationality'], p['nationality']), 0, p['name']]
+    return [disp_name(p), pos, int(p['overall']), int(p['age'] or 0), NAT_FIX.get(p['nationality'], p['nationality']), 0, p['name']]
 
 # wiki kadroları
 wiki = {}
@@ -497,9 +525,21 @@ def build_map(key, title, team_list, unit_specs, insets, ctx_bbox=None, lat0=Non
     return dict(W=W, H=H, land=path_of(land, eps, 0.8), ctx=path_of(ctx, max(0.7, eps * 1.5), 3), cells=out_cells, edges=out_edges,
                 insets=inset_rects)
 
+
+from logomap import slug as logo_slug
+from nations import NATIONS, WC2026, EURO, WIKI_NATIONS, OVERSEAS, TR_NAMES
+import numpy as np
+from PIL import Image, ImageDraw
+from scipy import ndimage
+
+IMG = os.path.join(os.path.dirname(OUT), 'img')
+def club_logo(name):
+    f = 'c/%s.webp' % logo_slug(name)
+    return f if os.path.exists(os.path.join(IMG, f)) else ''
+
 def team_out(t):
     return dict(name=t['name'], short=t['short'], city=t['city'], c1=t['c1'], c2=t['c2'], stadium=t['stadium'],
-                league=t['league'], src=t['src'], players=[r[:6] for r in t['players']])
+                league=t['league'], src=t['src'], logo=club_logo(t['name']), players=[r[:6] for r in t['players']])
 
 def write(key, obj):
     s = json.dumps(obj, ensure_ascii=False, separators=(',', ':'))
@@ -507,21 +547,37 @@ def write(key, obj):
         f.write('window.GAME_DATA=window.GAME_DATA||{};window.GAME_DATA[%s]=%s;\n' % (json.dumps(key), s))
     print(key, len(s) // 1024, 'KB')
 
+def silhouette(m, eps=3.0):
+    # menü kartları için çok kaba bir siluet
+    d = m.get('land') or ''.join(c['p'] for c in m['cells'])
+    rings = []
+    for part in re.findall(r'M([^Z]+)Z', d):
+        pts = [tuple(map(float, q.split(','))) for q in part.split('L')]
+        rings.append(pts)
+    return dict(W=m['W'], H=m['H'], d=path_of(rings, eps, 25))
+
+def club_cells(m, teams):
+    for i, c in enumerate(m['cells']):
+        c['own'] = i; c['cap'] = 1; c['name'] = teams[i]['city']
+    return m
+
 index = []
 for lk, L in LEAGUES.items():
     units_spec = [(u, L.get('minlat')) for u in L['units']]
-    m = build_map(lk, L['name'], L['teams'], units_spec, L.get('insets', []))
+    m = club_cells(build_map(lk, L['name'], L['teams'], units_spec, L.get('insets', [])), L['teams'])
     obj = dict(id=lk, kind='league', name=L['name'], country=L['country'], flag=L['flag'], cup=L['cup'],
                map=m, teams=[team_out(t) for t in L['teams']])
     write(lk, obj)
-    index.append(dict(id=lk, kind='league', name=L['name'], country=L['country'], flag=L['flag'], cup=L['cup'], n=len(L['teams'])))
+    index.append(dict(id=lk, kind='league', name=L['name'], country=L['country'], flag=L['flag'], cup=L['cup'], n=len(L['teams']),
+                      logos=[club_logo(t['name']) for t in sorted(L['teams'], key=lambda t: -sum(sorted([r[2] for r in t['players']], reverse=True)[:11]))[:5]],
+                      sil=silhouette(m)))
 
 EU_BBOX = (-16.5, 34.0, 50.8, 71.5)
 EU_INSETS = [('PMD', -14.6, 36.3, 1.0, 'Madeira'), ('PAZ', -14.4, 40.4, 0.38, 'Azorlar')]
+EU_EXTRA_ADM = ('TUR', 'CYP', 'GEO', 'ARM', 'AZE', 'CYN')
 eu_units = [(f['properties']['GU_A3'], None) for f in units
-            if (f['properties'].get('CONTINENT') == 'Europe' or f['properties'].get('ADM0_A3') in ('TUR', 'CYP', 'GEO', 'ARM', 'AZE', 'CYN'))
+            if (f['properties'].get('CONTINENT') == 'Europe' or f['properties'].get('ADM0_A3') in EU_EXTRA_ADM)
             and f['properties'].get('GU_A3') not in ('PMD', 'PAZ')]
-# Avrupa haritası için yalnızca bbox ile kesişen birimler
 def unit_in_bbox(code):
     for p in unit_polys(code):
         xs = [q[0] for q in p[0]]; ys = [q[1] for q in p[0]]
@@ -532,17 +588,243 @@ eu_units = [(c, None) for c, _ in eu_units if unit_in_bbox(c)]
 
 ucl_teams = [TEAMS[n] for n in UCL_TEAMS]
 assert len(ucl_teams) == 36
-m = build_map('ucl', 'Şampiyonlar Ligi', ucl_teams, eu_units, EU_INSETS, ctx_bbox=EU_BBOX, lat0=50, eps=0.7)
+m = club_cells(build_map('ucl', 'Şampiyonlar Ligi', ucl_teams, eu_units, EU_INSETS, ctx_bbox=EU_BBOX, lat0=50, eps=0.7), ucl_teams)
 write('ucl', dict(id='ucl', kind='ucl', name='Şampiyonlar Ligi', country='Avrupa', flag='🏆', cup='Şampiyonlar Ligi',
                   map=m, teams=[team_out(t) for t in ucl_teams]))
-index.append(dict(id='ucl', kind='ucl', name='Şampiyonlar Ligi', country='Avrupa', flag='🏆', cup='Şampiyonlar Ligi', n=36))
+index.append(dict(id='ucl', kind='ucl', name='Şampiyonlar Ligi', country='Avrupa', flag='🏆', cup='Şampiyonlar Ligi', n=36,
+                  logos=[club_logo(n) for n in ['Real Madrid', 'Arsenal', 'Paris Saint-Germain', 'Bayern München', 'Galatasaray']], sil=silhouette(m)))
 
-all_teams = [t for L in LEAGUES.values() for t in L['teams']]
-m = build_map('eu', 'Avrupa Fethi', all_teams, eu_units, EU_INSETS, ctx_bbox=EU_BBOX, lat0=50, W=1400, eps=0.8)
-write('eu', dict(id='eu', kind='europe', name='Büyük Avrupa Fethi', country='Avrupa', flag='🇪🇺', cup='Avrupa Kupası',
-                 map=m, teams=[team_out(t) for t in all_teams]))
-index.append(dict(id='eu', kind='europe', name='Büyük Avrupa Fethi', country='8 lig', flag='🇪🇺', cup='Avrupa Kupası', n=len(all_teams)))
+# ================= MİLLİ TAKIMLAR =================
+# kulüp kadrolarındaki düzeltilmiş puanlar (promosyon düzeltmesi vb.)
+override = {}
+club_of = {}
+for t in TEAMS.values():
+    for r in t['players']:
+        if r[6]:
+            override[r[6]] = r[2]; club_of[r[6]] = t['name']
+DS2DISP = {}
+for L in list(LEAGUES.values()):
+    for sp in L['clubs']:
+        DS2DISP[sp[0].lstrip('*')] = sp[1]
+for sp in UCL_EXTRA:
+    DS2DISP[sp[0].lstrip('*')] = sp[1]
+nat_pool = {}
+for p in ds['players']:
+    if FAKE(p):
+        continue
+    nat_pool.setdefault(NAT_FIX.get(p['nationality'], p['nationality']), []).append(p)
+
+def nat_row(p):
+    pos = p['primaryPosition'] if p['primaryPosition'] in LINE else 'CM'
+    ovr = override.get(p['name'], int(p['overall']))
+    club = club_of.get(p['name']) or DS2DISP.get(p['clubName'], p['clubName'])
+    return [disp_name(p), pos, ovr, int(p['age'] or 0), club, 0]
+
+nat_wiki = {}
+cur = None
+for line in open(os.path.join(os.path.dirname(__file__), 'nation_squads.txt'), encoding='utf-8'):
+    line = line.strip()
+    if not line: continue
+    if line.startswith('## '): cur = line[3:]; nat_wiki[cur] = []
+    else:
+        a, b = line.split('|'); nat_wiki[cur].append((WPOS[a], b))
+
+NTEAMS = {}
+for code, disp, dsn, key, flag, c1, c2 in NATIONS:
+    pool = [p for n in dsn for p in nat_pool.get(n, [])]
+    pool.sort(key=lambda p: -override.get(p['name'], p['overall']))
+    if code in WIKI_NATIONS:
+        rows = []; matched = []
+        for pos, name in nat_wiki[code]:
+            k = ' '.join(norm(name))
+            p = fuzzy_match(name, pool)
+            if not p and len(norm(name)) >= 2:
+                c = global_index.get(k, [])
+                if len(c) == 1: p = c[0]
+            if p:
+                r = nat_row(p); r[0] = name; rows.append(r); matched.append(r[2])
+            else:
+                rows.append([name, pos, max(55, min(80, WIKI_NATIONS[code] + (h(name) % 9) - 5)), 0, '', 1])
+        src = 'wiki'
+    else:
+        need = {'GK': 3, 'DEF': 9, 'MID': 8, 'FWD': 6}
+        chosen = []
+        for line_, n in need.items():
+            chosen += [p for p in pool if LINE.get(p['primaryPosition'], 'MID') == line_][:n]
+        ids = {p['eaId'] for p in chosen}
+        rest = [p for p in pool if p['eaId'] not in ids]
+        while len(chosen) < 26 and rest:
+            chosen.append(rest.pop(0))
+        rows = [nat_row(p) for p in chosen]
+        src = 'fc27'
+    rows.sort(key=lambda r: -r[2])
+    gks = sum(1 for r in rows if r[1] == 'GK')
+    if len(rows) < 20 or gks < 2:
+        print('WARN nation', code, len(rows), 'gk', gks)
+    NTEAMS[code] = dict(name=disp, short=code, city=disp, c1=c1, c2=c2, stadium='', league='nation', src=src,
+                        logo='f/%s.webp' % flag, players=rows, key=key, nation=1)
+
+def nteam_out(t):
+    return dict(name=t['name'], short=t['short'], city=t['city'], c1=t['c1'], c2=t['c2'], stadium='', league='nation',
+                src=t['src'], logo=t['logo'], players=t['players'], nation=1)
+
+def ring_area(r):
+    return abs(sum(r[i][0] * r[(i + 1) % len(r)][1] - r[(i + 1) % len(r)][0] * r[i][1] for i in range(len(r)))) / 2
+
+def build_country_map(teams, proj, bbox, W, eps, unit_filter, tiny=10.0, sea_link=0.012):
+    team_key = {t['key']: i for i, t in enumerate(teams)}
+    groups = {}; names = {}
+    for f in units:
+        pr = f['properties']; adm = pr['ADM0_A3']; gu = pr['GU_A3']
+        if adm == 'ATA' or not unit_filter(pr):
+            continue
+        key = gu if (adm == 'GBR' or gu in OVERSEAS) else adm
+        nm = pr['NAME'] if (adm == 'GBR' or gu in OVERSEAS) else pr['ADMIN']
+        for poly in polys_of(f['geometry']):
+            r = poly[0]
+            if bbox[0] < -170 and max(q[0] for q in r) < -168:
+                r = [(q[0] + 360, q[1]) for q in r]
+            xs = [q[0] for q in r]; ys = [q[1] for q in r]
+            if max(xs) < bbox[0] or min(xs) > bbox[2] or max(ys) < bbox[1] or min(ys) > bbox[3]:
+                continue
+            groups.setdefault(key, []).append(r); names[key] = nm
+    x0, y0 = proj(bbox[0], bbox[3]); x1, y1 = proj(bbox[2], bbox[1])
+    sx = W / (x1 - x0); H = int(round((y1 - y0) * sx))
+    P = lambda lon, lat: ((proj(lon, lat)[0] - x0) * sx, (proj(lon, lat)[1] - y0) * sx)
+    cells = []; ctx = []
+    for key, rings in groups.items():
+        pr_rings = []
+        for r in rings:
+            rr = clip_rect(r, bbox[0] - .5, bbox[1] - .5, bbox[2] + .5, bbox[3] + .5)
+            if len(rr) < 3: continue
+            q = dp([P(*pt) for pt in rr], eps)
+            if len(q) >= 3 and ring_area(q) >= 0.6: pr_rings.append(q)
+        if not pr_rings and key in team_key:
+            # çok küçük ada ülkesi: merkezine küçük bir daire koy
+            allp = [P(*pt) for r in rings for pt in r]
+            cx = sum(q[0] for q in allp) / len(allp); cy = sum(q[1] for q in allp) / len(allp)
+            pr_rings = [[(cx + 3 * math.cos(a / 8 * 2 * math.pi), cy + 3 * math.sin(a / 8 * 2 * math.pi)) for a in range(8)]]
+        if not pr_rings: continue
+        area = sum(ring_area(q) for q in pr_rings)
+        if area < tiny and key not in team_key:
+            ctx += pr_rings; continue
+        cells.append(dict(key=key, rings=pr_rings, area=area))
+    # raster etiketleri
+    img = Image.new('I', (W, H), 0); dr = ImageDraw.Draw(img)
+    for i, c in enumerate(sorted(range(len(cells)), key=lambda k: -cells[k]['area'])):
+        for q in cells[c]['rings']:
+            dr.polygon([(x, y) for x, y in q], fill=c + 1)
+    lab = np.array(img, dtype=np.int32)
+    land = lab > 0
+    dist, (iy, ix) = ndimage.distance_transform_edt(~land, return_indices=True)
+    near = lab[iy, ix]
+    pairs = {}
+    for a_, b_, da, db in ((near[:, :-1], near[:, 1:], dist[:, :-1], dist[:, 1:]), (near[:-1, :], near[1:, :], dist[:-1, :], dist[1:, :])):
+        msk = a_ != b_
+        A = a_[msk]; B = b_[msk]; D = np.maximum(da[msk], db[msk])
+        for u, v, d in zip(A.tolist(), B.tolist(), D.tolist()):
+            k = (min(u, v) - 1, max(u, v) - 1)
+            if d < pairs.get(k, 1e9): pairs[k] = d
+    n = len(cells)
+    nb = [set() for _ in range(n)]
+    link = sea_link * W
+    for (u, v), d in pairs.items():
+        if d <= 2.5 or d <= link:
+            nb[u].add(v); nb[v].add(u)
+    for i in range(n):
+        if not nb[i]:
+            cand = sorted([(d, (v if u == i else u)) for (u, v), d in pairs.items() if i in (u, v)])[:2]
+            for d, j in cand: nb[i].add(j); nb[j].add(i)
+    # bağlantılılık
+    lp = []
+    inner = land.copy()
+    inner[:, :-1] &= lab[:, :-1] == lab[:, 1:]; inner[:, 1:] &= lab[:, 1:] == lab[:, :-1]
+    inner[:-1, :] &= lab[:-1, :] == lab[1:, :]; inner[1:, :] &= lab[1:, :] == lab[:-1, :]
+    din = ndimage.distance_transform_edt(inner)
+    idx = list(range(1, n + 1))
+    mx = ndimage.maximum(din, lab, idx); mp = ndimage.maximum_position(din, lab, idx)
+    for i in range(n):
+        if mp[i] is None or (isinstance(mp[i], tuple) and len(mp[i]) == 0):
+            q = cells[i]['rings'][0]; lp.append((sum(p[0] for p in q) / len(q), sum(p[1] for p in q) / len(q), 1.0))
+        else:
+            lp.append((mp[i][1] + .5, mp[i][0] + .5, float(mx[i])))
+    def comps():
+        seen = [-1] * n; cs = []
+        for s0 in range(n):
+            if seen[s0] >= 0: continue
+            st = [s0]; seen[s0] = len(cs); comp = [s0]
+            while st:
+                u = st.pop()
+                for v in nb[u]:
+                    if seen[v] < 0: seen[v] = len(cs); st.append(v); comp.append(v)
+            cs.append(comp)
+        return cs
+    cs = comps()
+    while len(cs) > 1:
+        best = None
+        for a_ in cs[0]:
+            for oc in cs[1:]:
+                for b_ in oc:
+                    d = pairs.get((min(a_, b_), max(a_, b_)))
+                    if d is None: d = math.hypot(lp[a_][0] - lp[b_][0], lp[a_][1] - lp[b_][1]) * 1.5
+                    if best is None or d < best[0]: best = (d, a_, b_)
+        nb[best[1]].add(best[2]); nb[best[2]].add(best[1]); cs = comps()
+    # başlangıç sahipleri: takım ülkeleri kendileri, diğerleri en yakın takım
+    tmask = np.isin(lab, [i + 1 for i, c in enumerate(cells) if c['key'] in team_key])
+    _, (ty, tx) = ndimage.distance_transform_edt(~tmask, return_indices=True)
+    out = []
+    for i, c in enumerate(cells):
+        x, y, r = lp[i]
+        if c['key'] in team_key:
+            own = team_key[c['key']]; cap = 1
+        else:
+            yy = int(min(H - 1, max(0, y))); xx = int(min(W - 1, max(0, x)))
+            own = team_key[cells[lab[ty[yy, xx], tx[yy, xx]] - 1]['key']]; cap = 0
+        rr = min(15.0, r * 0.85)
+        if cap: rr = max(rr, 6.5)
+        elif rr < 3.2: rr = 0
+        name = teams[own]['name'] if cap else TR_NAMES.get(c['key'], names[c['key']])
+        out.append(dict(p=''.join('M' + 'L'.join(f'{x_:.1f},{y_:.1f}' for x_, y_ in q) + 'Z' for q in c['rings']),
+                        x=round(x, 1), y=round(y, 1), r=round(rr, 1), nb=sorted(nb[i]), own=own, cap=cap, name=name))
+    missing = [t['name'] for k, t in [(t['key'], t) for t in teams] if not any(c['key'] == k for c in cells)]
+    if missing: print('WARN missing map units', missing)
+    return dict(W=W, H=H, land='', ctx=path_of(ctx, eps, 0.5), cells=out, edges=[], insets=[], countries=1)
+
+def miller(lon, lat):
+    lat = max(-80, min(84, lat))
+    return lon, -1.25 * math.degrees(math.log(math.tan(math.pi / 4 + 0.4 * math.radians(lat))))
+def eqr(lat0):
+    k = math.cos(math.radians(lat0))
+    return lambda lon, lat: (lon * k, -lat)
+
+WORLD_BBOX = (-169, -56, 191, 80)
+def make_nation_mode(mid, name, codes, world, cupname, card_sub):
+    teams = [NTEAMS[c] for c in codes]
+    if world:
+        m = build_country_map(teams, miller, WORLD_BBOX, 1800, 1.0, lambda pr: True, tiny=6)
+    else:
+        m = build_country_map(teams, eqr(50), EU_BBOX, 1100, 0.7,
+                              lambda pr: pr.get('CONTINENT') == 'Europe' or pr['ADM0_A3'] in EU_EXTRA_ADM, tiny=4, sea_link=0.02)
+        # Avrupa dışını gri arka plan olarak ekle
+        ctx = []
+        x0, y0 = eqr(50)(EU_BBOX[0], EU_BBOX[3]); x1, _ = eqr(50)(EU_BBOX[2], EU_BBOX[1]); sx = 1100 / (x1 - x0)
+        for f in countries:
+            for poly in polys_of(f['geometry']):
+                r = poly[0]; xs = [q[0] for q in r]; ys = [q[1] for q in r]
+                if max(xs) < EU_BBOX[0] or min(xs) > EU_BBOX[2] or max(ys) < EU_BBOX[1] or min(ys) > EU_BBOX[3]: continue
+                rr = clip_rect(r, EU_BBOX[0] - 1, EU_BBOX[1] - 1, EU_BBOX[2] + 1, EU_BBOX[3] + 1)
+                if len(rr) >= 3: ctx.append([((eqr(50)(*q)[0] - x0) * sx, (eqr(50)(*q)[1] - y0) * sx) for q in rr])
+        m['ctx'] = path_of(ctx, 1.0, 3)
+    write(mid, dict(id=mid, kind='nations', name=name, country='Milli takımlar', flag='🌍' if world else '🇪🇺', cup=cupname,
+                    map=m, teams=[nteam_out(t) for t in teams]))
+    index.append(dict(id=mid, kind='nations', name=name, country=card_sub, flag='🌍' if world else '🇪🇺', cup=cupname, n=len(teams),
+                      logos=[t['logo'] for t in sorted(teams, key=lambda t: -sum(sorted([r[2] for r in t['players']], reverse=True)[:11]))[:5]],
+                      sil=silhouette(m, 4.0)))
+
+make_nation_mode('wc', 'Dünya Kupası 2026 takımları', WC2026, True, 'Dünya Kupası', '48 milli takım · dünya haritası')
+make_nation_mode('euro', 'Avrupa milli takımları', EURO, False, 'Avrupa Şampiyonası', '34 milli takım · Avrupa haritası')
+make_nation_mode('world', 'Dünya fethi', [n[0] for n in NATIONS], True, 'Dünya Kupası', f'{len(NATIONS)} milli takım · dünya haritası')
 
 with open(os.path.join(OUT, 'index.js'), 'w', encoding='utf-8') as f:
-    f.write('window.GAME_INDEX=%s;\n' % json.dumps(index, ensure_ascii=False))
+    f.write('window.GAME_INDEX=%s;\n' % json.dumps(index, ensure_ascii=False, separators=(',', ':')))
 print('done', sum(len(t['players']) for t in TEAMS.values()), 'players')

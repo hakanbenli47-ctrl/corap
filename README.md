@@ -18,15 +18,15 @@
 
 - **Lig haritaları:** Trendyol Süper Lig, Premier League, LaLiga, Serie A, Bundesliga, Ligue 1, Liga Portugal ve Eredivisie, 2026/27 sezonundaki takımlarıyla. Her ligin kendi kupası (Türkiye Kupası, FA Cup, Copa del Rey…) eleme modunda oynanabilir.
 - **Şampiyonlar Ligi:** 2026/27 lig aşamasının 36 takımı. Avrupa haritasında fetih ya da eleme kupası.
-- **Büyük Avrupa Fethi:** 8 ligin 150 takımı tek haritada.
+- **Milli takımlar:** Dünya fethi (72 ülke), 2026 Dünya Kupası'nın 48 takımıyla fetih ya da eleme, Avrupa'nın 34 milli takımıyla fetih ya da Avrupa Şampiyonası. Kadrolar FC 27 oyuncu havuzundan uyruğa göre en iyi 26 oyuncu; havuzu yetersiz 16 ülkenin kadrosu Wikipedia'daki son kadrolardan.
 
-Otomatik oynatma, 4 hız seçeneği, gol krallığı, maç geçmişi ve kadro ekranı vardır. Oyun tarayıcıda kaydedilir, kaldığın yerden devam edebilirsin.
+Otomatik oynatma, 4 hız seçeneği, ses efektleri, puan durumu (O G B M AV P), gol/asist/puan krallığı (oyuncu transfer olsa da istatistikleri kendisiyle gider), maç puanları, maç geçmişi ve saha dizilişli kadro ekranı vardır. Oyun tarayıcıda kaydedilir, kaldığın yerden devam edebilirsin.
 
 ## Veri
 
 - Kadrolar ve puanlar EA SPORTS FC 27 puanlarına dayanan 2026/27 veri setinden alınmıştır. Kaynak: [salanmato/fastfut](https://github.com/salanmato/fastfut), MIT lisanslı.
 - Veri setinde uydurma oyuncularla doldurulmuş ya da hiç bulunmayan 41 kulübün kadroları Wikipedia'dan (Kasım–Aralık 2026) alınmıştır. Bunlar Süper Lig, Liga Portugal ve Eredivisie'nin küçük kulüplerinin çoğu, Brest ve Le Mans ile Şampiyonlar Ligi'ndeki Slovan Bratislava, Sabah ve LASK'tır (tam liste `veri-araclari/clubs.py` dosyasında). Bu oyuncuların FC 27 puanı yoksa puanları tahmin edilir ve oyunda "~" işaretiyle gösterilir.
-- Harita sınırları: Natural Earth (kamu malı).
+- Harita sınırları: Natural Earth (kamu malı). Bayraklar: flag-icons (MIT). Kulüp logoları: luukhopman/football-logos arşivi; logolar kulüplerin tescilli markalarıdır, `public/oyun/img/c/` klasörü silinirse oyun renkli kısaltmalarla çalışmaya devam eder.
 
 Veri dosyaları `veri-araclari/` klasöründeki `build.py` betiğiyle üretilir (Python 3, matplotlib). Betik, veri setinin ve Natural Earth dosyalarının yerel kopyalarını bekler. Dosya yolları betiğin başında yazar. Çıktı `public/oyun/data/` klasörüne yazılır.
 
@@ -40,4 +40,4 @@ npm install
 npm run dev
 ```
 
-Oyun hayran yapımıdır. Hiçbir kulüp, lig veya kuruluşla bağlantısı yoktur. Kulüp logoları kullanılmaz, takımlar renkleri ve kısaltmalarıyla gösterilir.
+Oyun hayran yapımıdır. Hiçbir kulüp, lig, federasyon veya kuruluşla bağlantısı yoktur.
